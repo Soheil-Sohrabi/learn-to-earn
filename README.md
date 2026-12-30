@@ -42,6 +42,10 @@ npm run dev
 | `public/` | images and icons |
 | `package.json` | scripts and packages |
 
+## Design credit
+
+Design: [Online Education & LMS Website UI UX – 22 Pages](https://www.figma.com/community/file/1611384125331734933) by **XpartUI Agency**, from Figma Community, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed and turned into a working site in code.
+
 ## Author
 
 Soheil Sohrabi, web designer and developer in Coventry, UK: [soheilsohrabi.com](https://soheilsohrabi.com)
