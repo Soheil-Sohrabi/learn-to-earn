@@ -25,25 +25,22 @@ Next.js, React, static export
 
 ## Run it on your computer
 
-There is nothing to install. Serve the folder with any static server, then open the address it prints:
+You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
-npx serve .
+npm install
+npm run dev
 ```
 
-This repository holds the finished site that Next.js produced, ready to host. The scripts in it are compiled.
+`npm run build` makes the finished site in `out`.
 
 ## Files
 
 | | |
 |---|---|
-| `404/` | not found page |
-| `404.html` | not found page |
-| `_next/` | built scripts and styles |
-| `courses/` | course pages |
-| `dashboard/` | learner dashboard |
-| `img/` | images |
-| `index.html` | the page |
+| `app/` | pages and components |
+| `public/` | images and icons |
+| `package.json` | scripts and packages |
 
 ## Author
 
